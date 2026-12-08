@@ -29,7 +29,8 @@ main, footer, .nav { width:min(820px,100% - 40px); margin-inline:auto; }
   justify-content:space-between;
   align-items:center;
   padding:16px 0;
-  isolation:isolate;              
+  isolation:isolate;   
+  background-color: #ffffffda;           
 }
 
 .nav::before {
@@ -38,6 +39,7 @@ main, footer, .nav { width:min(820px,100% - 40px); margin-inline:auto; }
   inset:0 -100vmax;               
   background:rgb(255 255 255 / .88);
   z-index:-1;
+  width: 100%;
 }
 
 .logo { font-weight:800; color:var(--deep); }
