@@ -1,7 +1,7 @@
 export const site = {
   url: 'https://juddee.github.io', // change to your real domain
   name: 'Jude Eigbiremonlen',
-  role: 'Software Engineer exploring AI Engineering',
+  role: 'Software Engineer | AI Engineer',
   email: 'osejuddee@gmail.com',
   description: 'Jude Eigbiremonlen is a full-stack software engineer building web, mobile and AI-powered products.',
   cv: '/Jude-Eigbiremonlen-CV.pdf',
