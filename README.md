@@ -7,7 +7,7 @@ I build web and mobile software around business needs, with experience across he
 <!-- Once your portfolio is live, move this line out of the comment and add its address:
 🌐 **Portfolio:** https://your-address
 -->
-[![Website](https://juddee.vercel.app/)
+[![Website](https://juddee.vercel.app/)]
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/jude-eigbiremonlen/)
 [![DEV](https://img.shields.io/badge/DEV-0F3A85?style=for-the-badge&logo=devdotto&logoColor=white)](https://dev.to/heyjuddee)
 [![Email](https://img.shields.io/badge/Email-1D5FD1?style=for-the-badge&logo=gmail&logoColor=white)](mailto:osejuddee@gmail.com)
