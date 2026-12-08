@@ -42,7 +42,7 @@ export const education = [
 
 const dev = 'https://dev.to/heyjuddee/';
 export const posts = [
-  { title: "Just Switch Now: The Real Reason You'll End Up on Linux (WSL)", date: '8 Dec', tag: 'Linux', slug: 'just-switch-now-the-real-reason-youll-end-up-on-linux-wsl-425n' },
+  { title: "Why Does Every Senior Dev/Team Have a Linux Setup? The Real Reason You'll End Up on Linux (WSL)", date: '8 Dec', tag: 'Linux', slug: 'just-switch-now-the-real-reason-youll-end-up-on-linux-wsl-425n' },
   { title: 'How not to build a DB (One Efficient Database Design Principles)', date: '3 Oct', tag: 'Database', slug: 'how-not-to-build-a-db-one-efficient-database-design-principles-37ba' },
   { title: 'Outline: Add Prisma ORM to a Node.js project using PostgreSQL DB', date: '1 Oct', tag: 'Node.js', slug: 'outline-add-prisma-orm-to-a-nodejs-project-using-postgresql-db-3j2b' },
   { title: 'How not to build a login & signup system', date: '8 Jun', tag: 'Security', slug: 'how-not-to-build-a-login-signup-system-4fc5' },
