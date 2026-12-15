@@ -1,6 +1,10 @@
 import type { Metadata, Viewport } from 'next';
+import { Bricolage_Grotesque, Figtree } from 'next/font/google';
 import { site, socials } from '@/lib/data';
 import './globals.css';
+
+const display = Bricolage_Grotesque({ subsets: ['latin'], variable: '--font-display' });
+const body = Figtree({ subsets: ['latin'], variable: '--font-body' });
 
 const title = `${site.name} | Full-Stack Software Engineer`;
 
@@ -20,7 +24,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     jobTitle: 'Software Engineer', email: `mailto:${site.email}`, sameAs: socials.map((s) => s.href),
   };
   return (
-    <html lang="en">
+    <html lang="en" className={`${display.variable} ${body.variable}`}>
       <body>
         {children}
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(person) }} />
