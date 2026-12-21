@@ -4,7 +4,7 @@ export const site = {
   role: 'Software Engineer | AI Engineer',
   email: 'osejuddee@gmail.com',
   description: 'Jude Eigbiremonlen is a full-stack software engineer building web, mobile and AI-powered products.',
-  cv: '/Jude-Eigbiremonlen-CV.pdf',
+  cv: '/Jude Eigbiremonlen Resume.pdf',
   photo: '/jude-eigbiremonlen.jpeg', // put a file in /public and set e.g. '/me.jpg'
 };
 
